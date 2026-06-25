@@ -1,0 +1,158 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    overflow-x: hidden;
+
+
+}
+.header{
+    display: flex;
+    width: 90%;
+    font-size: 30px;
+    font-weight: 500;
+    margin: auto;
+    margin-top: 30px;
+    margin-bottom: 30px;
+    align-items: center;
+    justify-content: space-around;
+    
+}
+.header button{
+    border: none;
+    border-radius: 50%;
+}
+.header h3{
+    font-size: 40px;
+    margin-right: 70px;
+}
+.header_2{
+    display: flex;
+    /* padding: 0px 5%; */
+    padding-top: 200px;
+    background-color: #ededed;
+    width: 100%;
+    justify-content: space-between;
+
+}
+.Rinfo h1{ 
+    font-size: 50px;
+    margin-left: 10%;
+    margin-top: 10px;
+    margin-bottom: 10px;
+
+}
+.Rinfo{
+    margin-left: 30px;
+}
+.Rinfo p{
+    font-size: 30px;
+    width: 60%;
+    margin-top: 50px;
+    margin-left: 10%;
+    line-height: 50px;
+    
+
+}
+.header_2 div{
+    width: 40%;
+}
+.Rinfo button{
+    font-size: 30px;
+    padding: 20px 40px;
+    background-color:  #80C4D3;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    margin-top: 40px;
+    margin-right: 400px;
+    margin-left: 10%;
+
+}
+.Linfo img{
+    width: 100%;
+    
+}
+.Linfo{
+    margin-right: 200px;
+}
+
+.active h1{
+    color: #22343DCC;
+    font-size: 50px;
+    margin-left: 120px;
+
+}
+.active{
+    background-color: #ededed;
+    
+
+}
+.active h2{
+    font-size: 30px;
+    margin-top: 30px;
+}
+.bottombox{
+    display: flex;
+    width: 90%;
+    margin-top: 100px;
+    margin-left: 130px;
+    justify-content: space-between;
+    padding-bottom: 50px;
+}
+.bottombox div{
+    width: 32%;
+}   
+.active p{
+    font-size: 25px;
+    margin-top: 35px;
+    width: 70%;
+}
+.active img{
+    width: 100px;
+    border-radius: 10px;
+}
+.blog{
+    display: flex;
+
+}
+.blog div{
+    width: 300px;
+}
+.blog{
+    width: 90%;
+    margin: auto;
+
+    justify-content: space-around;
+    
+}
+.blog_div img{
+    width: 100%;
+}
+.blog_div p{
+    font-size: 25px;
+    width: 100%;
+    margin-top: 30px;
+}
+.blog_div h1{
+    font-size: 35px;
+    margin-top: 30px;
+}
+.blog_div h3{
+    font-size: 25px;
+    margin-top: 20px    ;
+}
+.buttonn{
+    width: 300px;
+    font-size: 30px;
+    margin-top: 40px;
+    margin-left: 130px;
+    margin-bottom: 50px;
+    padding: 20px 40px;
+    background-color:  #80C4D3;
+    color: white;
+    border: none;
+    border-radius: 10px;
+
+}
